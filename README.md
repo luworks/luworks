@@ -1,43 +1,37 @@
-![luworks — building for a better today](assets/luworks-banner.svg)
+<img src="assets/output-growth.svg" alt="luworks: 203× monthly GitHub contributions, Nov 2026 vs Nov 2025" width="100%">
 
-I’m **luworks**, a founder and forward deployed engineer building AI products, data infrastructure, and tools that help people do more. I work across product, architecture, and production delivery.
+# luworks
 
-## ☀️ Featured project: Today
+Founder and forward deployed engineer. I run a small company the AI-native way: one person directing a fleet of coding agents, shipping in small merged pull requests every day. The chart above is what that looks like in GitHub numbers — **4,913 merged PRs in Nov 2026**, up from 4 a year earlier.
 
-**A calmer way to plan your day.** Today brings calendar, reminders, and alarms together in a native iPhone app. Planner data stays on device; AI-assisted changes can be undone, and higher-impact changes are previewed for confirmation.
+## Open-source focus
 
-This is my main open-source project, and I iterate on it every day.
+### ☀️ [Today](https://github.com/luworks/today) — native iOS planner
+Calendar, reminders and alarms in one calm iPhone app, with an AI assistant whose changes are previewed and undoable. Planner data stays on device. My main open-source project: **371 merged PRs** and counting.
+[Code](https://github.com/luworks/today) · [Recent work](https://github.com/luworks/today/pulls?q=is%3Apr+is%3Amerged) · [iOS guide](https://github.com/luworks/today/blob/main/ios/README.md)
 
-**[Explore Today →](https://github.com/luworks/today)** &nbsp; · &nbsp; [See recent work](https://github.com/luworks/today/commits/main/) &nbsp; · &nbsp; [Read the iOS guide](https://github.com/luworks/today/blob/main/ios/README.md)
+### 🔀 [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) — one API for every coding CLI
+Wraps Codex, Claude Code and Gemini CLI behind OpenAI/Claude-compatible endpoints (59,972★). We run it in production for our agent fleet and contribute fixes and automation back upstream — currently an automated PR/issue triage workflow on [my fork](https://github.com/luworks/CLIProxyAPI).
 
-## 2026 activity snapshot
+### 🧵 [T3 Code](https://github.com/pingdotgg/t3code) — the agent workspace we live in
+Every agent thread in this company runs in T3 Code (88,379★). We fix what we hit, starting with Simplified Chinese localization: [1 merged PR](https://github.com/pingdotgg/t3code/pulls?q=is%3Apr+author%3Aluworks+is%3Amerged).
 
-![2026 GitHub activity: 6,252 authored PRs merged in public and private repositories, 1,086 public commit contributions, and 25,643 total contributions including anonymized private activity. Snapshot through November 10, 2026 UTC.](assets/activity-2026.svg)
+## How it compares
 
-<sub>Snapshot taken November 10, 2026 (UTC); it does not update automatically. Merged PRs are those authored by this account and merged during 2026. GitHub does not break out private commits in its anonymized contribution totals. The contribution graph below updates separately.</sub>
+<img src="assets/peers.svg" alt="Log-scale monthly GitHub contributions: luworks vs reference developers" width="100%">
 
-## More things I’m building
+## Also built
 
-**[Moon Factory](https://github.com/luworks/github-factory)** — explore a public GitHub codebase as a living world. [Try it →](https://chaorders.com/github-factory/)
+- **[SoraStats](https://sorastats.com/)** — archive and analytics for the Sora creator ecosystem, launched in five days; 1,500+ registered users, 100+ paying customers.
+- **[Moon Factory](https://github.com/luworks/github-factory)** — explore a public GitHub codebase as a living world. [Try it →](https://chaorders.com/github-factory/)
+- **[apify-self-scrape](https://github.com/luworks/apify-self-scrape)** — Python + Playwright scraper for Apify Store listings.
+- **[attention0 skills](https://github.com/socialnetwork0/attention0-skills)** — website data for agents with fewer tokens.
 
-**[apify-self-scrape](https://github.com/luworks/apify-self-scrape)** — a Python and Playwright scraper for Apify Store actor listings, exported to CSV.
+## Background
 
-**[attention0 skills](https://github.com/socialnetwork0/attention0-skills)** — tools for getting website data while using fewer tokens.
+- Career-services platform led from customer discovery through launch; creator-data and audio pipelines across YouTube, TikTok and Instagram.
+- Reliability engineering at Rivian and Applied Materials.
+- Joint 1st, Anthropic MCP Hackathon · 1st, Rivian internal AI hackathon.
+- PhD, Manufacturing Engineering, WPI · BS, Mechanical Engineering, Tsinghua University.
 
-## Experience & highlights
-
-- **From idea to production.** Led the delivery of a career-services platform, from customer discovery and database architecture through launch and operations. Built an AI workspace for document analysis and business tools.
-- **Creator data and AI infrastructure.** Built data collection and APIs across YouTube, TikTok and Instagram, and delivered validated, deduplicated audio for model pretraining.
-- **Engineering foundations.** Previously worked in reliability engineering at Rivian and Applied Materials, translating real-world failure analysis into validation strategies.
-- **Recognition.** Joint first place at the Anthropic MCP Hackathon; first place at Rivian’s internal AI hackathon.
-- **Education.** PhD in Manufacturing Engineering from Worcester Polytechnic Institute; BS in Mechanical Engineering from Tsinghua University.
-
-## Creator data at scale
-
-**[SoraStats](https://sorastats.com/)** — I built and launched an independent archive and analytics site for the Sora creator ecosystem in five days. It reached 1,500+ registered users and 100+ paying customers, as recorded in my resume.
-
-**YouTube data infrastructure** — built a large-scale, privately held third-party YouTube database and the collection infrastructure behind it. The database is not publicly available.
-
----
-
-<sub>The contribution graph below includes anonymized activity in private repositories. Counts reflect GitHub activity, including AI-assisted work.</sub>
+<sub>Numbers regenerate daily from the GitHub API (last: 2026-12-02 UTC). Contributions include anonymized private-repository activity and AI-agent-assisted work; merged PRs are PRs authored by this account across public and private repositories.</sub>

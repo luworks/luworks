@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="530" viewBox="0 0 1200 530" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="t">Monthly contributions vs peers</title><desc id="d">Log-scale monthly GitHub contributions for luworks and reference developers.</desc>
+<rect width="1200" height="530" rx="18" fill="#101c29"/>
+<text x="48" y="54" fill="#93c2b2" font-size="15" font-weight="700" letter-spacing="3">CONTEXT · MONTHLY CONTRIBUTIONS, LOG SCALE</text>
+<text x="48" y="82" fill="#b7c8c7" font-size="15">luworks next to well-known prolific developers. Same GitHub metric; peers show private work only if they opted in.</text>
+<path d="M96 446.0H966" stroke="#243644" stroke-dasharray="3 5"/>
+<text x="88" y="450.0" fill="#6f8790" font-size="12" text-anchor="end">1</text>
+<path d="M96 380.0H966" stroke="#243644" stroke-dasharray="3 5"/>
+<text x="88" y="384.0" fill="#6f8790" font-size="12" text-anchor="end">10</text>
+<path d="M96 314.0H966" stroke="#243644" stroke-dasharray="3 5"/>
+<text x="88" y="318.0" fill="#6f8790" font-size="12" text-anchor="end">100</text>
+<path d="M96 248.0H966" stroke="#243644" stroke-dasharray="3 5"/>
+<text x="88" y="252.0" fill="#6f8790" font-size="12" text-anchor="end">1,000</text>
+<path d="M96 182.0H966" stroke="#243644" stroke-dasharray="3 5"/>
+<text x="88" y="186.0" fill="#6f8790" font-size="12" text-anchor="end">10,000</text>
+<path d="M96 116.0H966" stroke="#243644" stroke-dasharray="3 5"/>
+<text x="88" y="120.0" fill="#6f8790" font-size="12" text-anchor="end">100,000</text>
+<text x="96.0" y="468" fill="#6f8790" font-size="12" text-anchor="middle">Jan 2025</text>
+<text x="333.3" y="468" fill="#6f8790" font-size="12" text-anchor="middle">Jul 2025</text>
+<text x="570.5" y="468" fill="#6f8790" font-size="12" text-anchor="middle">Jan 2026</text>
+<text x="807.8" y="468" fill="#6f8790" font-size="12" text-anchor="middle">Jul 2026</text>
+<polyline points="96.0,265.4 135.5,261.4 175.1,259.7 214.6,293.6 254.2,284.8 293.7,288.8 333.3,293.1 372.8,285.4 412.4,281.6 451.9,277.2 491.5,284.0 531.0,288.1 570.5,282.5 610.1,283.6 649.6,274.9 689.2,282.9 728.7,268.7 768.3,312.3 807.8,278.4 847.4,278.7 886.9,272.5 926.5,270.8 966.0,284.4" fill="none" stroke="#4d6571" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="96.0,276.7 135.5,269.2 175.1,288.2 214.6,290.8 254.2,290.9 293.7,276.3 333.3,301.4 372.8,332.2 412.4,303.0 451.9,292.1 491.5,277.8 531.0,289.6 570.5,258.2 610.1,218.9 649.6,230.1 689.2,252.3 728.7,275.4 768.3,230.0 807.8,251.8 847.4,261.9 886.9,208.4 926.5,184.5 966.0,186.1" fill="none" stroke="#4d6571" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="96.0,255.1 135.5,273.7 175.1,284.7 214.6,282.0 254.2,286.7 293.7,271.8 333.3,262.2 372.8,260.8 412.4,264.9 451.9,268.2 491.5,274.2 531.0,264.2 570.5,268.4 610.1,260.2 649.6,252.4 689.2,259.8 728.7,268.3 768.3,257.0 807.8,263.8 847.4,241.3 886.9,232.6 926.5,249.6 966.0,246.4" fill="none" stroke="#4d6571" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="96.0,340.3 135.5,307.8 175.1,313.2 214.6,346.7 254.2,364.8 293.7,336.9 333.3,324.2 372.8,318.0 412.4,324.6 451.9,300.3 491.5,344.9 531.0,326.8 570.5,314.9 610.1,283.1 649.6,281.7 689.2,299.0 728.7,314.3 768.3,318.3 807.8,313.7 847.4,319.7 886.9,303.3 926.5,265.7 966.0,233.5" fill="none" stroke="#4d6571" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="96.0,286.1 135.5,256.9 175.1,267.3 214.6,264.2 254.2,253.1 293.7,298.0 333.3,283.5 372.8,298.5 412.4,307.6 451.9,225.2 491.5,246.2 531.0,247.6 570.5,264.9 610.1,248.6 649.6,257.1 689.2,253.6 728.7,225.9 768.3,223.4 807.8,242.2 847.4,271.7 886.9,244.2 926.5,267.7 966.0,225.4" fill="none" stroke="#4d6571" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="96.0,312.1 135.5,299.8 175.1,312.9 214.6,304.2 254.2,307.8 293.7,324.6 333.3,343.3 372.8,286.0 412.4,250.0 451.9,273.3 491.5,288.0 531.0,331.1 570.5,287.9 610.1,265.6 649.6,292.1 689.2,298.5 728.7,312.1 768.3,251.2 807.8,266.3 847.4,305.6 886.9,234.8 926.5,237.8 966.0,269.4" fill="none" stroke="#4d6571" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="96.0,446.0 135.5,446.0 175.1,446.0 214.6,223.6 254.2,227.4 293.7,212.7 333.3,226.0 372.8,201.1 412.4,214.8 451.9,191.0 491.5,170.1 531.0,149.6 570.5,136.1 610.1,145.3 649.6,144.2 689.2,124.3 728.7,123.0 768.3,173.3 807.8,137.0 847.4,144.0 886.9,133.0 926.5,148.7 966.0,212.5" fill="none" stroke="#4d6571" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="96.0,263.2 135.5,260.9 175.1,320.0 214.6,310.2 254.2,288.9 293.7,299.8 333.3,309.3 372.8,332.7 412.4,361.6 451.9,330.6 491.5,349.5 531.0,304.8 570.5,293.8 610.1,273.8 649.6,307.1 689.2,331.1 728.7,296.5 768.3,213.6 807.8,213.4 847.4,177.0 886.9,184.1 926.5,162.6 966.0,221.1" fill="none" stroke="#4d6571" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="96.0,282.9 135.5,302.4 175.1,283.9 214.6,292.1 254.2,286.7 293.7,294.6 333.3,281.1 372.8,295.3 412.4,289.3 451.9,284.6 491.5,300.0 531.0,279.3 570.5,286.9 610.1,280.8 649.6,293.1 689.2,279.3 728.7,288.5 768.3,276.6 807.8,283.3 847.4,262.8 886.9,275.8 926.5,267.7 966.0,291.4" fill="none" stroke="#4d6571" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="96.0,300.3 135.5,300.5 175.1,336.9 214.6,336.9 254.2,332.7 293.7,354.9 333.3,446.0 372.8,383.0 412.4,310.2 451.9,311.3 491.5,328.6 531.0,313.2 570.5,299.0 610.1,281.0 649.6,259.4 689.2,245.0 728.7,210.1 768.3,233.5 807.8,316.1 847.4,225.3 886.9,208.7 926.5,188.8 966.0,176.4" fill="none" stroke="#f2bc78" stroke-width="4" stroke-linejoin="round"/>
+<text x="980" y="180.4" fill="#f2bc78" font-size="14" font-weight="700">luworks · 12,172</text>
+<text x="980" y="197.4" fill="#b7c8c7" font-size="12.5" font-weight="400">juliusmarminge · 8,665</text>
+<text x="980" y="216.5" fill="#b7c8c7" font-size="12.5" font-weight="400">steipete · 3,456</text>
+<text x="980" y="233.5" fill="#b7c8c7" font-size="12.5" font-weight="400">t3dotgg · 2,559</text>
+<text x="980" y="250.5" fill="#b7c8c7" font-size="12.5" font-weight="400">simonw · 2,199</text>
+<text x="980" y="267.5" fill="#b7c8c7" font-size="12.5" font-weight="400">shadcn · 1,658</text>
+<text x="980" y="284.5" fill="#b7c8c7" font-size="12.5" font-weight="400">mitchellh · 1,059</text>
+<text x="980" y="301.5" fill="#b7c8c7" font-size="12.5" font-weight="400">sindresorhus · 474</text>
+<text x="980" y="318.5" fill="#b7c8c7" font-size="12.5" font-weight="400">antfu · 281</text>
+<text x="980" y="335.5" fill="#b7c8c7" font-size="12.5" font-weight="400">torvalds · 220</text>
+<text x="48" y="506" fill="#6f8790" font-size="13">Jan 2025 – Nov 2026. Source: GitHub contributions calendar via GraphQL API. Peers chosen as public reference points, not a ranking.</text>
+</svg>
