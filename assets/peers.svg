@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="530" viewBox="0 0 1200 530" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
 <title id="t">Monthly contributions vs peers</title><desc id="d">Log-scale monthly GitHub contributions for luworks and reference developers.</desc>
 <rect width="1200" height="530" rx="18" fill="#101c29"/>
-<text x="48" y="54" fill="#93c2b2" font-size="15" font-weight="700" letter-spacing="3">CONTEXT · MONTHLY CONTRIBUTIONS, LOG SCALE</text>
-<text x="48" y="82" fill="#b7c8c7" font-size="15">luworks next to well-known prolific developers. Same GitHub metric; peers show private work only if they opted in.</text>
+<text x="48" y="54" fill="#93c2b2" font-size="15" font-weight="700" letter-spacing="3">LOG SCALE</text>
+<text x="48" y="82" fill="#b7c8c7" font-size="15">Monthly contributions vs other developers</text>
 <path d="M96 446.0H966" stroke="#243644" stroke-dasharray="3 5"/>
 <text x="88" y="450.0" fill="#6f8790" font-size="12" text-anchor="end">1</text>
 <path d="M96 380.0H966" stroke="#243644" stroke-dasharray="3 5"/>
@@ -39,5 +39,5 @@
 <text x="980" y="301.5" fill="#b7c8c7" font-size="12.5" font-weight="400">sindresorhus · 474</text>
 <text x="980" y="318.5" fill="#b7c8c7" font-size="12.5" font-weight="400">antfu · 281</text>
 <text x="980" y="335.5" fill="#b7c8c7" font-size="12.5" font-weight="400">torvalds · 220</text>
-<text x="48" y="506" fill="#6f8790" font-size="13">Jan 2025 – Nov 2026. Source: GitHub contributions calendar via GraphQL API. Peers chosen as public reference points, not a ranking.</text>
+<text x="48" y="506" fill="#6f8790" font-size="13">Jan 2025 – Nov 2026. Source: GitHub API.</text>
 </svg>
